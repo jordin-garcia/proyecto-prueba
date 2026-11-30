@@ -1,3 +1,5 @@
+import { Contador } from './componentes/Contador';
+
 const NOMBRE = 'proyecto-prueba';
 
 export function App() {
@@ -5,6 +7,7 @@ export function App() {
     <main>
       <h1>{NOMBRE}</h1>
       <p>Proyecto creado por la factory.</p>
+      <Contador />
     </main>
   );
 }
