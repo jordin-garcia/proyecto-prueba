@@ -32,9 +32,9 @@ jobs:
     if: >-
       (github.event.pull_request == null || github.event.pull_request.head.repo.full_name == github.repository) &&
       (github.event.workflow_run == null || github.event.workflow_run.head_repository.full_name == github.repository)
-    uses: jordin-garcia/software-factory/.github/workflows/despachador.yml@f582c6d72663e7d17e2bd6e1bded1de12a87b7ea
+    uses: jordin-garcia/software-factory/.github/workflows/despachador.yml@15de5cfa3df7ad4e9b7fc9b7b45e156fae8a0ad7
     with:
-      version_factory: f582c6d72663e7d17e2bd6e1bded1de12a87b7ea
+      version_factory: 15de5cfa3df7ad4e9b7fc9b7b45e156fae8a0ad7
       app_id: ${{ vars.FACTORY_APP_ID }}
       app_client_id: ${{ vars.FACTORY_APP_CLIENT_ID }}
       app_login: ${{ vars.FACTORY_APP_LOGIN }}
