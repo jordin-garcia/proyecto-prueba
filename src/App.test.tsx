@@ -12,6 +12,16 @@ test('muestra el nombre del proyecto como título principal', () => {
   expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('proyecto-prueba');
 });
 
+test('muestra al final un pie con el año de la fecha actual', () => {
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date(2042, 5, 1, 10, 0, 0));
+  const { container } = render(<App />);
+  const pie = screen.getByRole('contentinfo');
+  expect(pie.tagName).toBe('FOOTER');
+  expect(pie.textContent).toBe('© 2042');
+  expect(container.lastElementChild).toBe(pie);
+});
+
 test.each([
   [9, 'Buenos días'],
   [21, 'Buenas noches'],
