@@ -18,6 +18,8 @@ on:
   status:
   schedule:
     - cron: '*/30 * * * *'
+  # Lo lanza `encender` de la factory: GitHub no emite ningún evento al cambiar FACTORY_ACTIVA. Solo corre la reconciliación.
+  workflow_dispatch:
 
 # El token de Actions solo lee. Lo que escribe en GitHub lo hace el token de la aplicación de la factory.
 permissions:
@@ -34,9 +36,9 @@ jobs:
     if: >-
       (github.event.pull_request == null || github.event.pull_request.head.repo.full_name == github.repository) &&
       (github.event.workflow_run == null || github.event.workflow_run.head_repository.full_name == github.repository)
-    uses: jordin-garcia/software-factory/.github/workflows/despachador.yml@5fcd59105c9f08f4feda41aec39b3080eb1bbd17
+    uses: jordin-garcia/software-factory/.github/workflows/despachador.yml@76f94cd8c8a1771c6129bfe113fde0af69711162
     with:
-      version_factory: 5fcd59105c9f08f4feda41aec39b3080eb1bbd17
+      version_factory: 76f94cd8c8a1771c6129bfe113fde0af69711162
       app_id: ${{ vars.FACTORY_APP_ID }}
       app_client_id: ${{ vars.FACTORY_APP_CLIENT_ID }}
       app_login: ${{ vars.FACTORY_APP_LOGIN }}
