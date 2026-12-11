@@ -1,0 +1,20 @@
+{
+  "metricas": {
+    "tareasHechas": 3,
+    "tareasBloqueadas": 2,
+    "rondasPorTarea": 1,
+    "costoEstimadoPorTareaUsd": 0.2257,
+    "turnosPorTarea": 18.33,
+    "pausasPorCupo": 0,
+    "problemasTrasMerge": 0
+  },
+  "criterio": {
+    "tareasRiesgoBajo": 3,
+    "aprobadasSinCambios": 3,
+    "porcentaje": 100,
+    "problemasTrasMerge": 0,
+    "cumple": false,
+    "minimoTareas": 20,
+    "minimoPorcentaje": 90
+  }
+}
