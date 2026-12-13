@@ -9,7 +9,7 @@ function botonClics() {
 }
 
 function botonReiniciar() {
-  return screen.getByRole('button', { name: 'Reiniciar' }) as HTMLButtonElement;
+  return screen.getByRole('button', { name: 'Volver a 0' }) as HTMLButtonElement;
 }
 
 test('muestra Clics: 0 al inicio y suma uno por cada clic', () => {
@@ -21,19 +21,20 @@ test('muestra Clics: 0 al inicio y suma uno por cada clic', () => {
   expect(boton.textContent).toBe('Clics: 2');
 });
 
-test('Reiniciar empieza desactivado', () => {
+test('Volver a 0 empieza desactivado', () => {
   render(<Contador />);
+  expect(screen.getAllByRole('button')).toHaveLength(2);
   expect(botonReiniciar().disabled).toBe(true);
 });
 
-test('Reiniciar se activa tras un clic', () => {
+test('Volver a 0 se activa tras un clic', () => {
   render(<Contador />);
   fireEvent.click(botonClics());
   expect(botonClics().textContent).toBe('Clics: 1');
   expect(botonReiniciar().disabled).toBe(false);
 });
 
-test('Reiniciar vuelve a 0, se desactiva y permite contar de nuevo', () => {
+test('Volver a 0 vuelve a 0, se desactiva y permite contar de nuevo', () => {
   render(<Contador />);
   for (let i = 0; i < 3; i++) fireEvent.click(botonClics());
   expect(botonClics().textContent).toBe('Clics: 3');

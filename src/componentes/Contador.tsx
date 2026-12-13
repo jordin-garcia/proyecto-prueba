@@ -8,7 +8,7 @@ export function Contador() {
         Clics: {clics}
       </button>
       <button type="button" disabled={clics === 0} onClick={() => setClics(0)}>
-        Reiniciar
+        Volver a 0
       </button>
     </>
   );
