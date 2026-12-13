@@ -1,0 +1,20 @@
+{
+  "proyecto": "jordin-garcia/proyecto-prueba",
+  "issue": 31,
+  "tipo": "especificacion",
+  "rol": "crear-tareas",
+  "urlEjecucion": "https://github.com/jordin-garcia/proyecto-prueba/actions/runs/49053185112/attempts/1",
+  "modelo": null,
+  "inicio": "2026-12-13T01:50:48.008Z",
+  "fin": "2026-12-13T01:50:48.008Z",
+  "duracionSeg": 0,
+  "resultado": "termino",
+  "estadoResultante": "factory:en-curso",
+  "turnos": 0,
+  "costoEstimadoUsd": null,
+  "herramientas": {},
+  "permisosDenegados": [],
+  "datos": {
+    "cupo": null
+  }
+}
