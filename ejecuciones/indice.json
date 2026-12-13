@@ -1168,5 +1168,27 @@
       "cambiosPedidosPor": null,
       "cupo": null
     }
+  },
+  {
+    "proyecto": "jordin-garcia/proyecto-prueba",
+    "issue": 32,
+    "tipo": "tarea",
+    "rol": "verificador",
+    "urlEjecucion": "https://github.com/jordin-garcia/proyecto-prueba/actions/runs/49055418951/attempts/1",
+    "modelo": null,
+    "inicio": "2026-12-13T02:16:00.164Z",
+    "fin": "2026-12-13T02:16:00.164Z",
+    "duracionSeg": 0,
+    "resultado": "termino",
+    "estadoResultante": "factory:hecha",
+    "turnos": 0,
+    "costoEstimadoUsd": null,
+    "herramientas": {},
+    "permisosDenegados": [],
+    "datos": {
+      "sana": true,
+      "motivos": [],
+      "cupo": null
+    }
   }
 ]
