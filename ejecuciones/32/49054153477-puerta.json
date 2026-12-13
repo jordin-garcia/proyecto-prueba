@@ -1,0 +1,23 @@
+{
+  "proyecto": "jordin-garcia/proyecto-prueba",
+  "issue": 32,
+  "tipo": "tarea",
+  "rol": "puerta",
+  "modelo": null,
+  "inicio": "2026-12-13T02:01:39.167Z",
+  "fin": "2026-12-13T02:01:52.676Z",
+  "urlEjecucion": "https://github.com/jordin-garcia/proyecto-prueba/actions/runs/49054153477/attempts/1",
+  "duracionSeg": 14,
+  "resultado": "termino",
+  "estadoResultante": "factory:cambios-pedidos",
+  "turnos": 0,
+  "costoEstimadoUsd": null,
+  "herramientas": {},
+  "permisosDenegados": [],
+  "datos": {
+    "riesgo": "bajo",
+    "via": null,
+    "cambiosPedidosPor": "jordin-garcia",
+    "cupo": null
+  }
+}
