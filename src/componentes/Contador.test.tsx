@@ -4,11 +4,43 @@ import { Contador } from './Contador';
 
 afterEach(cleanup);
 
+function botonClics() {
+  return screen.getByRole('button', { name: /Clics/ });
+}
+
+function botonReiniciar() {
+  return screen.getByRole('button', { name: 'Volver a 0' }) as HTMLButtonElement;
+}
+
 test('muestra Clics: 0 al inicio y suma uno por cada clic', () => {
   render(<Contador />);
-  const boton = screen.getByRole('button');
+  const boton = botonClics();
   expect(boton.textContent).toBe('Clics: 0');
   fireEvent.click(boton);
   fireEvent.click(boton);
   expect(boton.textContent).toBe('Clics: 2');
+});
+
+test('Volver a 0 empieza desactivado', () => {
+  render(<Contador />);
+  expect(screen.getAllByRole('button')).toHaveLength(2);
+  expect(botonReiniciar().disabled).toBe(true);
+});
+
+test('Volver a 0 se activa tras un clic', () => {
+  render(<Contador />);
+  fireEvent.click(botonClics());
+  expect(botonClics().textContent).toBe('Clics: 1');
+  expect(botonReiniciar().disabled).toBe(false);
+});
+
+test('Volver a 0 vuelve a 0, se desactiva y permite contar de nuevo', () => {
+  render(<Contador />);
+  for (let i = 0; i < 3; i++) fireEvent.click(botonClics());
+  expect(botonClics().textContent).toBe('Clics: 3');
+  fireEvent.click(botonReiniciar());
+  expect(botonClics().textContent).toBe('Clics: 0');
+  expect(botonReiniciar().disabled).toBe(true);
+  fireEvent.click(botonClics());
+  expect(botonClics().textContent).toBe('Clics: 1');
 });
