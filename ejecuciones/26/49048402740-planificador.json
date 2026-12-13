@@ -1,0 +1,30 @@
+{
+  "proyecto": "jordin-garcia/proyecto-prueba",
+  "issue": 26,
+  "tipo": "especificacion",
+  "rol": "planificador",
+  "urlEjecucion": "https://github.com/jordin-garcia/proyecto-prueba/actions/runs/49048402740/attempts/1",
+  "modelo": "opus",
+  "inicio": "2026-12-13T00:57:59.386Z",
+  "fin": "2026-12-13T00:58:29.824Z",
+  "duracionSeg": 30,
+  "resultado": "termino",
+  "estadoResultante": "factory:plan-propuesto",
+  "turnos": 12,
+  "costoEstimadoUsd": 0.17494959999999998,
+  "herramientas": {
+    "Read": 9,
+    "Glob": 1,
+    "StructuredOutput": 1
+  },
+  "permisosDenegados": [],
+  "datos": {
+    "cupo": {
+      "cincoHoras": 0.06,
+      "sieteDias": 0.08,
+      "reiniciaCincoHoras": "2026-12-13T05:30:00.000Z",
+      "reiniciaSieteDias": "2026-12-17T10:00:00.000Z",
+      "rechazado": false
+    }
+  }
+}
