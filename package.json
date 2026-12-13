@@ -13,6 +13,7 @@
     "lint": "eslint .",
     "arquitectura": "depcruise src --config .dependency-cruiser.cjs",
     "test": "vitest run",
+    "test:vigilar": "vitest",
     "cobertura": "vitest run --coverage",
     "e2e": "playwright test",
     "verificar": "npm run tipos && npm run lint && npm run arquitectura && npm run test"
