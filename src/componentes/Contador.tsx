@@ -3,8 +3,13 @@ import { useState } from 'react';
 export function Contador() {
   const [clics, setClics] = useState(0);
   return (
-    <button type="button" onClick={() => setClics(clics + 1)}>
-      Clics: {clics}
-    </button>
+    <>
+      <button type="button" onClick={() => setClics(clics + 1)}>
+        Clics: {clics}
+      </button>
+      <button type="button" disabled={clics === 0} onClick={() => setClics(0)}>
+        Reiniciar
+      </button>
+    </>
   );
 }
