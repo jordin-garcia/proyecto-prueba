@@ -34,3 +34,12 @@ test.each([
   expect(saludo?.textContent).toBe(esperado);
   expect(screen.getByText('Proyecto creado por la factory.')).toBeTruthy();
 });
+
+test('muestra «Hoy es lunes» justo después del saludo', () => {
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date(2024, 0, 15, 10, 0, 0));
+  render(<App />);
+  const dia = screen.getByRole('heading', { level: 1 }).nextElementSibling?.nextElementSibling;
+  expect(dia?.tagName).toBe('P');
+  expect(dia?.textContent).toBe('Hoy es lunes');
+});
