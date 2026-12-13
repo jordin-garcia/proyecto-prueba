@@ -992,5 +992,36 @@
     "datos": {
       "cupo": null
     }
+  },
+  {
+    "proyecto": "jordin-garcia/proyecto-prueba",
+    "issue": 32,
+    "tipo": "tarea",
+    "rol": "implementador",
+    "urlEjecucion": "https://github.com/jordin-garcia/proyecto-prueba/actions/runs/49053243048/attempts/1",
+    "modelo": "sonnet",
+    "inicio": "2026-12-13T01:52:00.228Z",
+    "fin": "2026-12-13T01:52:19.516Z",
+    "duracionSeg": 19,
+    "resultado": "termino",
+    "estadoResultante": "factory:en-revision",
+    "turnos": 9,
+    "costoEstimadoUsd": 0.057612300000000005,
+    "herramientas": {
+      "Read": 3,
+      "Write": 2,
+      "Bash": 2,
+      "StructuredOutput": 1
+    },
+    "permisosDenegados": [],
+    "datos": {
+      "cupo": {
+        "cincoHoras": 0.2,
+        "sieteDias": 0.1,
+        "reiniciaCincoHoras": "2026-12-13T05:30:00.000Z",
+        "reiniciaSieteDias": "2026-12-17T10:00:00.000Z",
+        "rechazado": false
+      }
+    }
   }
 ]
