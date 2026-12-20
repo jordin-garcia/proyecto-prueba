@@ -22,8 +22,12 @@ test('muestra Clics: 0 al inicio y suma uno por cada clic', () => {
 });
 
 test('la frase de clics se actualiza con cada clic y al volver a 0', () => {
-  const { container } = render(<Contador />);
-  const frase = () => container.querySelector('p')?.textContent;
+  render(<Contador />);
+  const frase = () => {
+    const elemento = botonReiniciar().nextElementSibling;
+    expect(elemento?.tagName).toBe('P');
+    return elemento?.textContent;
+  };
   expect(frase()).toBe('Todavía no has hecho clic');
   fireEvent.click(botonClics());
   expect(frase()).toBe('Has hecho 1 clic');
