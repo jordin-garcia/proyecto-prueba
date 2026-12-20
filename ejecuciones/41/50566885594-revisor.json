@@ -1,0 +1,32 @@
+{
+  "proyecto": "jordin-garcia/proyecto-prueba",
+  "issue": 41,
+  "tipo": "tarea",
+  "rol": "revisor",
+  "urlEjecucion": "https://github.com/jordin-garcia/proyecto-prueba/actions/runs/50566885594/attempts/1",
+  "modelo": "opus",
+  "inicio": "2026-12-20T01:49:18.236Z",
+  "fin": "2026-12-20T01:49:27.832Z",
+  "duracionSeg": 10,
+  "resultado": "termino",
+  "estadoResultante": "factory:esperando-aprobacion",
+  "turnos": 8,
+  "costoEstimadoUsd": 0.0783172,
+  "herramientas": {
+    "Read": 6,
+    "StructuredOutput": 1
+  },
+  "permisosDenegados": [],
+  "datos": {
+    "veredicto": "aprobado",
+    "ronda": 1,
+    "revisorExterno": null,
+    "cupo": {
+      "cincoHoras": 0.13,
+      "sieteDias": 0.02,
+      "reiniciaCincoHoras": "2026-12-20T05:10:00.000Z",
+      "reiniciaSieteDias": "2026-12-24T10:00:00.000Z",
+      "rechazado": false
+    }
+  }
+}
